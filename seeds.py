@@ -20,7 +20,7 @@ def parse_args(args=None):
     parser.add_argument('--left', type=int, default=2)
     parser.add_argument('--right', type=int, default=10)
 
-    parser.add_argument('--seed', default=2021, type=int)
+    parser.add_argument('--seed', default=42, type=int)
 
     args = parser.parse_args(args)
 
