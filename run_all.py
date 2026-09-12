@@ -11,7 +11,7 @@ import torch
 
 
 parser = argparse.ArgumentParser()
-parser.add_argument('--seed', type=int, default=2021)
+parser.add_argument('--seed', type=int, default=42)
 args = parser.parse_args()
 
 seed = args.seed
